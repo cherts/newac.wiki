@@ -20,15 +20,15 @@ Contributors:
 # On the Web #
 
 > ## Project Homepage ##
-> > You can find the official homepage of NewAC at http://www.symmetrica.net/newac.
+> > You can find the official homepage of NewAC at https://github.com/CHERTS/newac/.
 
 
 > ## Project Discussion ##
-> > Discussion and support can be found on the Google Group newac-users at http://groups.google.com/group/newac-users.
+> > Discussion and support can be found on the Github https://github.com/CHERTS/newac/issues.
 
 
 > ## Project Source ##
-> > The source code for NewAC is now hosted on Google Code http://code.google.com/p/newac/.
+> > The source code for NewAC is now hosted on Github https://github.com/CHERTS/newac/.
 
 # Version History #
 
